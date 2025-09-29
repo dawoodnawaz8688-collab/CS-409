@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CS 409", "CS 409\CS 409.csproj", "{4875B82C-96D7-4177-9FEB-8AEF1F4A1E4C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week1 Ex1", "Week1 Ex1\Week1 Ex1.csproj", "{4DB8F032-0085-40BC-8E28-42D601D31F74}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week1 Ex2", "Week1 Ex2\Week1 Ex2.csproj", "{BB326F4F-8317-497E-96B7-E8D37795E419}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4875B82C-96D7-4177-9FEB-8AEF1F4A1E4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4875B82C-96D7-4177-9FEB-8AEF1F4A1E4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4875B82C-96D7-4177-9FEB-8AEF1F4A1E4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4875B82C-96D7-4177-9FEB-8AEF1F4A1E4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DB8F032-0085-40BC-8E28-42D601D31F74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DB8F032-0085-40BC-8E28-42D601D31F74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DB8F032-0085-40BC-8E28-42D601D31F74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DB8F032-0085-40BC-8E28-42D601D31F74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB326F4F-8317-497E-96B7-E8D37795E419}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB326F4F-8317-497E-96B7-E8D37795E419}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB326F4F-8317-497E-96B7-E8D37795E419}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB326F4F-8317-497E-96B7-E8D37795E419}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D84CDCE7-73FD-4231-BFC9-909BAF351ACB}
+	EndGlobalSection
+EndGlobal
